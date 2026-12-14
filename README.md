@@ -18,7 +18,13 @@ This is a self-created small practice dataset (`sleep_scores.csv`) containing 20
 ### Figure 1: Daily Sleep Hours vs. Midterm Exam Score
 ![Figure 1](figure1.png)
 
+
 **Interpretation:** From the scatter plot, students who sleep between 7 and 8 hours per day generally achieve the highest midterm exam scores (ranging from 82 to 95). Scores tend to decrease for those who sleep too little (under 5 hours) or too much (over 9 hours), although there is an outlier who scored 88 with only 5 hours of sleep.
+### Figure 2: Average Exam Score by Sleep Duration Group
+![Figure 2](figure2.png)
+
+**Interpretation:** Grouping the data into four sleep duration intervals clearly shows that the **7.5 - 8.5 hrs** group achieved the highest average score (**89.8**), while the **<= 5.5 hrs** group had the lowest average score (**68.6**). This confirms that sufficient sleep contributes to better exam performance, whereas excessive sleep (**>= 9.0 hrs**, average **76.0**) may lead to lower scores.
+
 
 ## Code I Can Explain
 Here are three core code blocks used in my project along with simple explanations:
