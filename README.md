@@ -1,7 +1,13 @@
 # Does More Sleep Lead to Better Exam Scores? (睡眠時間越多，考試成績越高嗎？)
 
+## About Me
+Hello! My name is Chan,shou-yung. I am interested in data analysis and daily health habits, and I hope to explore the relationship between sleep duration and academic performance using Python.
+
 ## My Question
-學生的每日平均睡眠時數是否與期中考成績呈正相關？
+Is a student's average daily sleep duration positively correlated with their midterm exam score?
+
+## My Dataset
+This is a self-created small practice dataset (`sleep_scores.csv`) containing 20 records with three columns: Student ID (`Student_ID`), average daily sleep duration (`Sleep_Hours`), and midterm exam score (`Exam_Score`).
 
 ## Results
 ![Figure 1](figure1.png)
